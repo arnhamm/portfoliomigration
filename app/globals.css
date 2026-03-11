@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Accessibility preferences */
+.a11y-large {
+  font-size: 112.5%;
+}
+
+.a11y-contrast {
+  background: #000 !important;
+  color: #fff !important;
+}
+
+.a11y-contrast a {
+  color: #7dd3fc !important;
+}
+
+.a11y-reduce-motion * {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* Respect OS reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background-color: #0b0b10;
+  color: #f9fafb;
+}
+
+a {
+  color: #f97316;
+}
+

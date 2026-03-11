@@ -1,0 +1,34 @@
+{
+  "redirects": [
+    {
+      "source": "/about-me",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/digital-heart",
+      "destination": "/work/digital-heart",
+      "permanent": true
+    },
+    {
+      "source": "/wildlife",
+      "destination": "/work/wildlife",
+      "permanent": true
+    },
+    {
+      "source": "/service-nsw-verifiable-credentials",
+      "destination": "/work/service-nsw-verifiable-credentials",
+      "permanent": true
+    },
+    {
+      "source": "/service-nsw-nsw-digital-identity",
+      "destination": "/work/service-nsw-nsw-digital-identity",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/#contact",
+      "permanent": true
+    }
+  ]
+}
